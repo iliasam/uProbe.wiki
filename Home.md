@@ -1,16 +1,18 @@
 uProbe is a simple logic/oscilloscopic probe for electronic circuits in a highlighter case.  
   
-Supported operation modes:  
+**See this video**: https://youtu.be/MtbWYYT8b84  
+  
+Article (in Russian) about this device: https://radiokot.ru/artfiles/6639/  
+  
+## Supported operation modes
 * Logic probe  
 * Voltmeter (0-30V)  
 * Frequency meter (10-200kHz, only positive polarity)  
 * UART Baudrate measurement  
 * Slow oscilloscope  
 
-**See this video**: https://youtu.be/MtbWYYT8b84  
-  
-Article (in Russian) about it: https://radiokot.ru/artfiles/6639/  
-  
+## Device description  
+
 Main parts:  
 * MCU - STM32F303CBT6  
 * LCD - Color IPS 160x80 0.96", ST7735S.  
@@ -30,3 +32,8 @@ PCB Top side:
   
 PCB Bottom side:  
 <img src="https://github.com/iliasam/uProbe/blob/master/Schematic/AssemblyBOTTOM.png" alt="drawing" width="700"/>  
+  
+## Programming
+MCU can be programmed with ST-Link programmer (or other with STM32 support), you need to connect pads SWCLK (P7), SWDIO (P6), GND to the programmer.  
+You can find firmware here: https://github.com/iliasam/uProbe/tree/master/Firmware  
+Compiled HEX file for programming: https://raw.githubusercontent.com/iliasam/uProbe/master/Firmware/firmware_1_3.hex  
