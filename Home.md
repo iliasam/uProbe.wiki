@@ -36,4 +36,4 @@ PCB Bottom side:
 ## Programming
 MCU can be programmed with ST-Link programmer (or other with STM32 support), you need to connect pads SWCLK (P7), SWDIO (P6) (marked with white silk at the image above), GND to the programmer.  
 You can find firmware here: https://github.com/iliasam/uProbe/tree/master/Firmware  
-Compiled HEX file for programming: https://raw.githubusercontent.com/iliasam/uProbe/master/Firmware/firmware_1_3.hex  
+Compiled HEX file for programming: https://raw.githubusercontent.com/iliasam/uProbe/master/Firmware/firmware_1_5.hex  
