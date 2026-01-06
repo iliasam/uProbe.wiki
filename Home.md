@@ -25,7 +25,7 @@ You can find PCB BOM here: https://github.com/iliasam/uProbe/blob/master/Schemat
   
 PCB Schematic:  
 Original resolution: https://raw.githubusercontent.com/iliasam/uProbe/master/Schematic/Schematic_v2_0.png  
-<img src="https://github.com/iliasam/uProbe/blob/master/Schematic/Schematic_v2_0.png " alt="drawing" width="900"/>   
+<img src="https://github.com/iliasam/uProbe/blob/master/Schematic/Schematic_v2_0.png" alt="drawing" width="900"/>   
   
 PCB Top side:  
 <img src="https://github.com/iliasam/uProbe/blob/master/Schematic/AssemblyTOP.png" alt="drawing" width="700"/>  
